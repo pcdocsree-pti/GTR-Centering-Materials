@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | GTR Centering Materials | Construction Equipment Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a5f7a;
+            --primary-dark: #0f4c5c;
+            --secondary: #ff9a3c;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+h2:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--secondary);
+}
+
+        h3 {
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-small {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: var(--primary);
+        }
+
+        .logo-text span {
+            color: var(--secondary);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: var(--secondary);
+        }
+
+        .mobile-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1073&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 180px 0 60px;
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .breadcrumb {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+
+        .breadcrumb a {
+            color: var(--secondary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .breadcrumb a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .breadcrumb i {
+            margin: 0 15px;
+            color: var(--light-gray);
+        }
+
+        .breadcrumb span {
+            color: var(--light-gray);
+        }
+
+        /* Products Intro */
+        .products-intro {
+            padding: 80px 0;
+            background-color: white;
+        }
+
+        .intro-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .intro-content h2 {
+            margin-bottom: 20px;
+        }
+
+        .intro-content p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+
+        /* Category Sections */
+        .category-section {
+            padding: 80px 0;
+        }
+
+        .category-section:nth-child(even) {
+            background-color: var(--light);
+        }
+
+        .category-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .category-title {
+            margin-bottom: 10px;
+        }
+
+        .category-title:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .category-subtitle {
+            color: var(--gray);
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Product Grid */
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        .product-content {
+            padding: 25px;
+        }
+
+        .product-content h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .product-description {
+            color: var(--gray);
+            margin-bottom: 20px;
+            min-height: 60px;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .product-features li {
+            margin-bottom: 8px;
+            padding-left: 5px;
+        }
+
+        .product-features i {
+            color: var(--secondary);
+            margin-right: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 70px 0 20px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 50px;
+        }
+
+        .footer-column {
+            flex: 0 0 calc(25% - 30px);
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            color: white;
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: var(--light-gray);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .contact-info {
+            list-style: none;
+        }
+
+        .contact-info li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--secondary);
+            margin-top: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Quick Navigation */
+        .quick-nav {
+            background-color: var(--primary);
+            padding: 15px 0;
+            position: sticky;
+            top: 70px;
+            z-index: 99;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .quick-nav-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .quick-nav-link {
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .quick-nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-column {
+                flex: 0 0 calc(50% - 20px);
+            }
+
+            .page-header {
+                padding: 150px 0 50px;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .quick-nav-links {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 5px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                flex-direction: column;
+                background-color: white;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 20px 0;
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-header {
+                padding: 130px 0 40px;
+                margin-top: 60px;
+            }
+
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .breadcrumb {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .footer-column {
+                flex: 0 0 100%;
+            }
+
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-text">GTR Centering Materials</div>
+            </a>
+
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" id="home">
+        <div class="container">
+            <h1>Our Equipment & Products</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Products</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Navigation -->
+    <div class="quick-nav">
+        <div class="container">
+            <div class="quick-nav-links">
+                <a href="#construction-machinery" class="quick-nav-link">Construction Machinery</a>
+                <a href="#material-handling" class="quick-nav-link">Material Handling</a>
+                <a href="#site-support" class="quick-nav-link">Site Support</a>
+                <a href="#power-tools" class="quick-nav-link">Power Tools</a>
+                <a href="#specialized" class="quick-nav-link">Specialized Equipment</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Intro -->
+    <section class="products-intro">
+        <div class="container">
+            <div class="intro-content">
+                <h2>Comprehensive Equipment Solutions</h2>
+                <p>At GTR Centering Materials, we offer a wide range of construction equipment and centring materials. From heavy machinery to specialized tools, we have everything you need to complete your project efficiently and on schedule.</p>
+                <p>All our equipment is regularly maintained, safety inspected, and ready to perform on your job site.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 1: Construction Machinery -->
+    <section id="construction-machinery" class="category-section">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="category-title fade-in">Construction Machinery</h2>
+                <p class="category-subtitle fade-in">Heavy equipment for excavation, earthmoving, and construction projects</p>
+            </div>
+            
+            <div class="category-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://5.imimg.com/data5/ANDROID/Default/2024/10/459988949/KL/ZC/JJ/3221958/product-500x500.jpg" alt="Centering Sheet">
+                    </div>
+                    <div class="product-content">
+                        <h3>Centering Sheet</h3>
+                        <p class="product-description">Pioneers in the industry, we offer 3*2 Centering Sheets from India.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> 3x2 feet dimensions</li>
+                            <li><i class="fas fa-check"></i> Heavy-duty construction</li>
+                            <li><i class="fas fa-check"></i> Long-lasting durability</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Get Quotation Price
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://5.imimg.com/data5/IOS/Default/2024/12/476669985/TO/RK/WW/16447826/product-jpeg.png" alt="Self Loading Concrete Mixer">
+                    </div>
+                    <div class="product-content">
+                        <h3>Self Loading Concrete Mixer</h3>
+                        <p class="product-description">Our range of services include Mixer Machine - 1 Load capacity.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Self-loading capability</li>
+                            <li><i class="fas fa-check"></i> 1 load capacity</li>
+                            <li><i class="fas fa-check"></i> Easy operation</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Get Quotation Price
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://images.jdmagicbox.com/quickquotes/images_main/ladder-lift-2017167705-0qzgpune.jpg" alt="Ladder Lift">
+                    </div>
+                    <div class="product-content">
+                        <h3>Ladder Lift</h3>
+                        <p class="product-description">Pioneers in the industry, we offer Ladder Lift Upto 55 Ft from India.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Up to 55 ft height</li>
+                            <li><i class="fas fa-check"></i> Safe and stable</li>
+                            <li><i class="fas fa-check"></i> Easy to transport</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Get Quotation Price
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 2: Material Handling Equipment -->
+    <section id="material-handling" class="category-section">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="category-title fade-in">Material Handling Equipment</h2>
+                <p class="category-subtitle fade-in">Equipment for lifting, moving, and transporting materials on site</p>
+            </div>
+            
+            <div class="category-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://elebia.com/wp-content/uploads/2020/07/type-of-mobile-cranes.jpg" alt="Mobile Crane">
+                    </div>
+                    <div class="product-content">
+                        <h3>Mobile Cranes</h3>
+                        <p class="product-description">Versatile cranes for lifting and moving heavy materials on site.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Various capacities available</li>
+                            <li><i class="fas fa-check"></i> Easy transport between sites</li>
+                            <li><i class="fas fa-check"></i> Quick setup and operation</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://heavyequipmentcollege.edu/wp-content/uploads/2021/03/how-forklift-works-hec-scaled-1.jpg" alt="Forklift">
+                    </div>
+                    <div class="product-content">
+                        <h3>Forklifts</h3>
+                        <p class="product-description">Material handling equipment for loading, unloading, and stacking.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Various load capacities</li>
+                            <li><i class="fas fa-check"></i> Suitable for indoor/outdoor use</li>
+                            <li><i class="fas fa-check"></i> Efficient pallet handling</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://www.rockthorn.co.uk/wp-content/uploads/2025/01/lajos-szabo-lzW4Zv95-Ts-unsplash-1.jpg" alt="Telescopic Handler">
+                    </div>
+                    <div class="product-content">
+                        <h3>Telescopic Handlers</h3>
+                        <p class="product-description">Versatile machines for lifting and placing materials at height.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> High reach capability</li>
+                            <li><i class="fas fa-check"></i> Multiple attachments available</li>
+                            <li><i class="fas fa-check"></i> Rough terrain operation</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 4 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://www.inboundlogistics.com/wp-content/uploads/dump-trucks.jpg" alt="Dump Truck">
+                    </div>
+                    <div class="product-content">
+                        <h3>Dump Trucks</h3>
+                        <p class="product-description">Heavy-duty trucks for transporting bulk materials on construction sites.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Large capacity hauling</li>
+                            <li><i class="fas fa-check"></i> Off-road capability</li>
+                            <li><i class="fas fa-check"></i> Earthmoving support</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 3: Site Support Equipment -->
+    <section id="site-support" class="category-section">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="category-title fade-in">Site Support Equipment</h2>
+                <p class="category-subtitle fade-in">Essential equipment for construction site operations and support</p>
+            </div>
+            
+            <div class="category-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://cloudfrontgharpediabucket.gharpedia.com/uploads/2019/03/Concrete-Mixer-02-0209020001.jpg" alt="Concrete Mixer">
+                    </div>
+                    <div class="product-content">
+                        <h3>Concrete Mixers</h3>
+                        <p class="product-description">Mobile mixers for on-site concrete production and delivery.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Various capacities available</li>
+                            <li><i class="fas fa-check"></i> Drum mixers and transit mixers</li>
+                            <li><i class="fas fa-check"></i> Reliable performance</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://www.easternplanthire.com/wp-content/uploads/Compactor-For-Hire-600x400-1.jpeg" alt="Compactors">
+                    </div>
+                    <div class="product-content">
+                        <h3>Compactors</h3>
+                        <p class="product-description">Equipment for soil, asphalt, and material compaction on site.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Plate compactors for small areas</li>
+                            <li><i class="fas fa-check"></i> Roller compactors for large areas</li>
+                            <li><i class="fas fa-check"></i> Trench compactors for narrow spaces</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://5.imimg.com/data5/SELLER/Default/2021/8/BD/FM/UX/28853289/electric-power-generator-500x500.png" alt="Generators">
+                    </div>
+                    <div class="product-content">
+                        <h3>Power Generators</h3>
+                        <p class="product-description">Reliable power sources for construction sites without electricity.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Various capacities from 5KVA to 500KVA</li>
+                            <li><i class="fas fa-check"></i> Diesel powered for reliability</li>
+                            <li><i class="fas fa-check"></i> Silent options for residential areas</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 4 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://i0.wp.com/www.goseeko.com/blog/wp-content/uploads/2021/10/jackson-allan-M48wzb6VlEA-unsplash-scaled-1.jpg?fit=1706%2C2560&ssl=1" alt="Scaffolding">
+                    </div>
+                    <div class="product-content">
+                        <h3>Scaffolding</h3>
+                        <p class="product-description">Temporary structures for worker access and support during construction.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Modular systems for flexibility</li>
+                            <li><i class="fas fa-check"></i> Safety compliant with standards</li>
+                            <li><i class="fas fa-check"></i> Quick assembly and dismantling</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 4: Power Tools -->
+    <section id="power-tools" class="category-section">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="category-title fade-in">Power Tools & Hand Tools</h2>
+                <p class="category-subtitle fade-in">Electric and pneumatic tools for construction, finishing, and maintenance work</p>
+            </div>
+            
+            <div class="category-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://www.bosch-pt.co.in/in/en/ocsmedia/409474-117/application-image/1434x828/cordless-rotary-hammer-with-sds-plus-pro-gbh-185-li-06119240f0.jpg" alt="Power Drills">
+                    </div>
+                    <div class="product-content">
+                        <h3>Power Drills & Hammers</h3>
+                        <p class="product-description">Electric and cordless drills, hammer drills, and rotary hammers.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Various sizes and capacities</li>
+                            <li><i class="fas fa-check"></i> Cordless and electric options</li>
+                            <li><i class="fas fa-check"></i> Masonry and concrete drilling</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://cdn.shopify.com/s/files/1/0420/9970/3974/files/recriporating_saw_480x480.jpg?v=1725411508" alt="Saws">
+                    </div>
+                    <div class="product-content">
+                        <h3>Cutting & Sawing Tools</h3>
+                        <p class="product-description">Circular saws, jigsaws, reciprocating saws, and concrete saws.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Wood, metal, and concrete cutting</li>
+                            <li><i class="fas fa-check"></i> Various blade types available</li>
+                            <li><i class="fas fa-check"></i> Safety features included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://5.imimg.com/data5/SELLER/Default/2024/9/452572160/HS/OK/SO/196415188/grinders-and-sanders-china-to-india-ddp.jpeg" alt="Grinders">
+                    </div>
+                    <div class="product-content">
+                        <h3>Grinders & Sanders</h3>
+                        <p class="product-description">Angle grinders, bench grinders, and sanders for surface preparation.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Metal grinding and cutting</li>
+                            <li><i class="fas fa-check"></i> Concrete surface preparation</li>
+                            <li><i class="fas fa-check"></i> Wood sanding and finishing</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 4 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://www.sakabrasives.com/wp-content/uploads/2017/11/Air-compressors-pneumatic-tools.jpg" alt="Compressors">
+                    </div>
+                    <div class="product-content">
+                        <h3>Air Compressors & Tools</h3>
+                        <p class="product-description">Pneumatic tools powered by portable air compressors.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Various compressor sizes</li>
+                            <li><i class="fas fa-check"></i> Nail guns, staplers, sprayers</li>
+                            <li><i class="fas fa-check"></i> Impact wrenches and chippers</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category 5: Specialized Equipment -->
+    <section id="specialized" class="category-section">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="category-title fade-in">Specialized Equipment</h2>
+                <p class="category-subtitle fade-in">Specialized tools and machinery for specific construction tasks</p>
+            </div>
+            
+            <div class="category-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://www.chennaicorecuttings.com/wp-content/uploads/2024/09/core-cutting-services-1.jpg" alt="Core Cutting">
+                    </div>
+                    <div class="product-content">
+                        <h3>Core Cutting Machines</h3>
+                        <p class="product-description">Equipment for precise cutting of concrete, asphalt, and masonry.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Diamond core bits</li>
+                            <li><i class="fas fa-check"></i> Various diameters</li>
+                            <li><i class="fas fa-check"></i> Dry and wet cutting options</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://www.raseq.com/wp-content/uploads/2021/09/shutterstock_102425401.jpg" alt="Demolition">
+                    </div>
+                    <div class="product-content">
+                        <h3>Demolition Equipment</h3>
+                        <p class="product-description">Tools and machinery for controlled demolition work.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Jackhammers and breakers</li>
+                            <li><i class="fas fa-check"></i> Concrete crushers</li>
+                            <li><i class="fas fa-check"></i> Selective demolition tools</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/71Qsztsy+5L.jpg" alt="Welding">
+                    </div>
+                    <div class="product-content">
+                        <h3>Welding Equipment</h3>
+                        <p class="product-description">Arc welders, MIG welders, and welding accessories.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Various welding processes</li>
+                            <li><i class="fas fa-check"></i> Portable and stationary units</li>
+                            <li><i class="fas fa-check"></i> Safety equipment included</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Card 4 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="https://metricop.com/cdn/shop/articles/leica-total-station-on-tripod_ce95aaff-840b-4ff8-8a45-3043dd4bc79d.jpg?v=1759733767" alt="Surveying">
+                    </div>
+                    <div class="product-content">
+                        <h3>Surveying Equipment</h3>
+                        <p class="product-description">Tools for site measurement, leveling, and layout.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Laser levels and transits</li>
+                            <li><i class="fas fa-check"></i> Measuring tapes and wheels</li>
+                            <li><i class="fas fa-check"></i> GPS surveying equipment</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-small">
+                            <i class="fas fa-question-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>GTR Centering Materials</h3>
+                    <p>Providing premium construction equipment and centring solutions for the construction industry since 2005. We are committed to quality, safety, and innovation.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Product Categories</h3>
+                    <ul class="footer-links">
+                        <li>Construction Machinery</li>
+                        <li>Material Handling</li>
+                        <li>Site Support Equipment</li>
+                        <li>Power Tools</li>
+                        <li>Specialized Equipment</li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> No 4, Near Food Street, Thudiyalur Road, Saravanampatti,
+                            Coimbatore-641035, Tamil Nadu
+                        </li>
+                        <li><i class="fas fa-phone"></i> +91 9843144608</li>
+                        <li><i class="fas fa-envelope"></i> sales@gtrcentring.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026 GTR Centering Materials. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileToggle.innerHTML = navMenu.classList.contains('active')
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '0';
+                header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.padding = '';
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 150,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Initialize animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with fade-in class
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>
